@@ -17,6 +17,7 @@ htmlcov/
 .DS_Store
 
 # Private project data
+.data/
 data/**
 !data/**/
 !data/**/.gitkeep
